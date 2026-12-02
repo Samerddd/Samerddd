@@ -12,6 +12,7 @@ I build responsive web applications with React, Node.js, and REST APIs. I enjoy 
 
 ## Featured projects
 
+- **Observability & developer tooling** · [LogNest](https://github.com/Samerddd/LogNest) — centralized log aggregation and error tracking with a live log explorer, project API keys, and Redis rate limiting.
 - [IronX — Live website](https://ironsync-delta.vercel.app) — a bilingual workout tracker with weekly plans, workout logs, and lift progression.
 - [Academic Collaborative Vault](https://github.com/Samerddd/academic-collaborative) — academic file sharing with versioning and role-based access.
 - [Support Desk API](https://github.com/Samerddd/support-desk-api) — a Node.js and SQLite REST API for support ticket intake, prioritization, and resolution.
